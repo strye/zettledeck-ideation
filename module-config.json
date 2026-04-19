@@ -1,0 +1,24 @@
+{
+  "workspaceFolders": {
+    "mergeKey": "role",
+    "preserveUserFields": ["enabled", "folder"],
+    "entries": [
+	    { 
+			"folder": "Atelier/",   
+			"role": "jots",        
+			"description": "A place for quick notes and capturing ideas",                                          
+			"source": "ideation", 
+	        "required": false,
+			"enabled": true 
+		},
+    	{ 
+			"folder": "Chrysalis/", 
+			"role": "ideation",     
+			"description": "A place to expand and incubate ideas",                                                
+			"source": "ideation", 
+        	"required": false,
+			"enabled": true 
+		}
+    ]
+  }
+}
